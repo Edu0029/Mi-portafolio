@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio personal de Luis Eduardo Flores Chancahuaña, estudiante de Ingeniería de Sistemas.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Luis Eduardo Flores | Portafolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio"><span class="brand-mark">LF</span><span>LUIS FLORES<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a class="nav-link active" href="#inicio">Inicio</a>
+        <a class="nav-link" href="#sobre-mi">Sobre mí</a>
+        <a class="nav-link" href="#habilidades">Habilidades</a>
+        <a class="nav-link" href="#proyectos">Proyectos</a>
+        <a class="nav-link" href="#contacto">Contacto</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema"><span id="themeIcon">☼</span></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section container" id="inicio">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> PORTAFOLIO PERSONAL</div>
+        <p class="hello">Hola, soy</p>
+        <h1>Luis Eduardo<br><span>Flores Chancahuaña</span></h1>
+        <h2 class="hero-role">Estudiante de <span id="typedRole">Ingeniería de Sistemas</span><span class="cursor">|</span></h2>
+        <p class="hero-description">Me interesa la tecnología y el desarrollo de soluciones digitales. En este espacio comparto mi formación, las herramientas que voy aprendiendo y algunos proyectos académicos.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#proyectos">Ver proyectos <span>↗</span></a>
+          <a class="btn btn-outline" href="#contacto">Contactarme</a>
+        </div>
+        <div class="social-row"><span class="social-note">Conoce mi trabajo</span><a href="#proyectos" aria-label="Proyectos">⌘</a><a href="#contacto" aria-label="Contacto">✉</a></div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="photo-frame"><img src="assets/perfil.png" alt="Fotografía de Luis Eduardo Flores Chancahuaña"></div>
+        <div class="floating-chip chip-top"><span class="chip-dot"></span> En constante aprendizaje</div>
+        <div class="floating-chip chip-bottom"><span>⌘</span> Sistemas · Tecnología</div>
+        <div class="visual-glow"></div>
+      </div>
+      <a class="scroll-hint" href="#sobre-mi"><span></span> Desliza para conocer más</a>
+    </section>
+
+    <section class="section container" id="sobre-mi">
+      <div class="section-heading reveal"><p class="eyebrow">01 / SOBRE MÍ</p><h2>Un poco <span>sobre mí</span></h2><p class="section-intro">Conoce mi perfil y el camino que estoy construyendo en el mundo de la tecnología.</p></div>
+      <div class="about-grid">
+        <article class="about-card glass reveal"><div class="card-icon">✦</div><h3>Mi perfil</h3><p>Soy estudiante de Ingeniería de Sistemas. Me interesa comprender cómo se diseñan y desarrollan sistemas que ayuden a resolver necesidades reales. Busco fortalecer mis conocimientos mediante la práctica y los proyectos académicos.</p></article>
+        <article class="about-card glass reveal"><div class="card-icon">◎</div><h3>Mi enfoque</h3><p>Me encuentro desarrollando habilidades en programación, bases de datos y diseño de aplicaciones web. Valoro la organización, la curiosidad y el aprendizaje continuo como parte de mi formación.</p></article>
+        <article class="about-card glass reveal"><div class="card-icon">↗</div><h3>Mi objetivo</h3><p>Seguir creciendo como profesional de tecnología, participar en proyectos colaborativos y convertir los conocimientos adquiridos en soluciones funcionales y bien construidas.</p></article>
+      </div>
+    </section>
+
+    <section class="section container" id="habilidades">
+      <div class="section-heading reveal"><p class="eyebrow">02 / HABILIDADES</p><h2>Tecnologías que <span>exploro</span></h2><p class="section-intro">Herramientas y conceptos que forman parte de mi aprendizaje actual.</p></div>
+      <div class="skills-layout">
+        <div class="skill-feature glass reveal"><div class="skill-feature-top"><span class="card-icon">⌘</span><span class="mini-label">APRENDIZAJE CONTINUO</span></div><h3>Construyendo soluciones<br>paso a paso.</h3><p>Combino fundamentos de programación con herramientas de desarrollo para crear proyectos web y aplicaciones.</p><div class="skill-tags"><span>Desarrollo web</span><span>Programación</span><span>Bases de datos</span></div></div>
+        <div class="skills-list reveal">
+          <div class="skill-item"><div class="skill-meta"><span>HTML5</span><small>Fundamentos</small></div><div class="skill-track"><span style="--level:78%"></span></div></div>
+          <div class="skill-item"><div class="skill-meta"><span>CSS3</span><small>Fundamentos</small></div><div class="skill-track"><span style="--level:72%"></span></div></div>
+          <div class="skill-item"><div class="skill-meta"><span>JavaScript</span><small>En aprendizaje</small></div><div class="skill-track"><span style="--level:55%"></span></div></div>
+          <div class="skill-item"><div class="skill-meta"><span>Java / Spring Boot</span><small>En aprendizaje</small></div><div class="skill-track"><span style="--level:48%"></span></div></div>
+          <div class="skill-item"><div class="skill-meta"><span>MySQL</span><small>Fundamentos</small></div><div class="skill-track"><span style="--level:58%"></span></div></div>
+          <div class="skill-item"><div class="skill-meta"><span>Git y GitHub</span><small>En práctica</small></div><div class="skill-track"><span style="--level:45%"></span></div></div>
+        </div>
+      </div>
+      <p class="skills-disclaimer">Los niveles son referenciales y representan mi etapa actual de aprendizaje.</p>
+    </section>
+
+    <section class="section container" id="proyectos">
+      <div class="section-heading reveal"><p class="eyebrow">03 / PROYECTOS</p><h2>Trabajos y <span>proyectos</span></h2><p class="section-intro">Una selección de ejercicios y proyectos académicos desarrollados durante mi formación.</p></div>
+      <div class="project-grid">
+        <article class="project-card glass reveal"><div class="project-art art-one"><div class="mock-window"><div class="mock-bar"><i></i><i></i><i></i></div><div class="mock-content"><b>AGENDA</b><span></span><span></span><span class="short"></span><div class="mock-blocks"><i></i><i></i><i></i></div></div></div><span class="art-label">01</span></div><div class="project-body"><div class="project-type">PROYECTO ACADÉMICO</div><h3>Agenda Escolar Inteligente</h3><p>Propuesta de sistema orientado a apoyar la organización de actividades y el seguimiento de tareas escolares para docentes.</p><div class="project-tags"><span>UML</span><span>Diseño de sistemas</span><span>Prototipado</span></div></div></article>
+        <article class="project-card glass reveal"><div class="project-art art-two"><div class="code-window"><span>PRODUCTO.JAVA</span><code>class Producto {<br>&nbsp; id;<br>&nbsp; nombre;<br>&nbsp; precio;<br>}</code></div><span class="art-label">02</span></div><div class="project-body"><div class="project-type">PROYECTO ACADÉMICO</div><h3>Gestión de productos CRUD</h3><p>Desarrollo de un módulo de operaciones para registrar, consultar, actualizar y eliminar productos, trabajando con una base de datos.</p><div class="project-tags"><span>Java</span><span>Spring Boot</span><span>MySQL</span></div></div></article>
+        <article class="project-card glass reveal"><div class="project-art art-three"><div class="browser-card"><div class="browser-head"></div><div class="browser-lines"><i></i><i></i><i></i></div><div class="browser-button"></div></div><span class="art-label">03</span></div><div class="project-body"><div class="project-type">PROYECTO PERSONAL</div><h3>Portafolio web</h3><p>Esta página reúne mi presentación, habilidades y proyectos en una interfaz adaptable a diferentes tamaños de pantalla.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div></article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contacto">
+      <div class="contact-wrap">
+        <h2 class="contact-title reveal">Contácta<span>me</span></h2>
+        <form class="contact-form reveal" id="contactForm">
+          <input type="text" id="contactName" name="nombre" placeholder="Tu nombre" aria-label="Tu nombre" required>
+          <input type="email" id="contactEmail" name="correo" placeholder="Tu correo electrónico" aria-label="Tu correo electrónico" required>
+          <textarea id="contactMessage" name="mensaje" placeholder="Escribe tu mensaje..." aria-label="Escribe tu mensaje" required></textarea>
+          <button class="contact-submit" type="submit">Enviar mensaje</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="copyright">© <span id="year"></span> <strong>Luis Eduardo Flores Chancahuaña</strong><br>Todos los derechos reservados.</div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
